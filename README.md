@@ -1,16 +1,26 @@
-## Hi there 👋
+# Greetings, I'm Richard-Williams-786 🙌
 
-<!--
-**Richard-Williams-786/Richard-Williams-786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer. One more refactor.
 
-Here are some ideas to get you started:
+### Fun fact
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+### Toolbox
+
+- PHP
+- Kotlin & Android
+- Elixir
+- C#
+- Rust
+
+### Currently
+
+- 📚 Learning Lua and OCaml
+- 🔨 Building a Rust rewrite of something
+
+### About me
+
+- 💬 Ask me about CSS
+- 📍 Based in Edinburgh
+- 🎯 Interested in side projects and clean code
